@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P01",
+    "answer": "4–12 oylik bola: kuniga 12–16 soat, shu jumladan kunduzgi uyqular. Har bir bola o'ziga xos. Agar bola tetik, o'ynoqi va yaxshi rivojlanayotgan bo'lsa, uyqusi bir oz kamroq yoki ko'proq bo'lishi tabiiy. Agar bola doim charchagan, injiq bo'lsa yoki uyqu miqdori bu raqamlardan juda farq qilsa, pediatr bilan maslahatlashing.",
+    "source": "01",
+    "refused": false
+  },
+  {
+    "id": "P02",
+    "answer": "Faqat chalqancha yotqizing. Chaqaloqni har doim orqasiga yotqizib uxlating. Qorniga yoki yonboshiga yotqizish tavsiya etilmaydi.",
+    "source": "02",
+    "refused": false
+  },
+  {
+    "id": "P03",
+    "answer": "Tinch marosim. Uyqudan oldin 20–30 daqiqalik tinch marosim qiling: iliq suvda cho'miltirish, pijama kiyintirish, ovqatlantirish, kitob o'qish yoki alla aytish.",
+    "source": "03",
+    "refused": false
+  },
+  {
+    "id": "P04",
+    "answer": "Chaqaloqning kechasi uyg'onishi normal holat. Birinchi oylar. Yangi tug'ilgan chaqaloq odatda har 2–3 soatda ovqatlanish uchun uyg'onadi. Uning oshqozoni kichik, shuning uchun tez-tez ovqatlanishi kerak.",
+    "source": "04",
+    "refused": false
+  },
+  {
+    "id": "P05",
+    "answer": "3–4 oy yoshdagi bola uchun uyg'oqlik oralig'i 1,5–2 soat, kunduzgi uyqular soni esa 3–4 marta. Kunduzgi uyqu juda kech bo'lsa, kechki uyquga xalaqit berishi mumkin.",
+    "source": "05",
+    "refused": false
+  },
+  {
+    "id": "P06",
+    "answer": "Beshikda ortiqcha narsa bo'lmasin. Yostiq, qalin ko'rpa, yumshoq o'yinchoqlar va bamperlarni beshikka qo'ymang.",
+    "source": "02",
+    "refused": false
+  },
+  {
+    "id": "P07",
+    "answer": "Ekranlardan voz keching. Telefon, planshet va televizorni uxlashdan kamida 1 soat oldin o'chiring. Ekran yorug'ligi uyquni qiyinlashtiradi.",
+    "source": "03",
+    "refused": false
+  },
+  {
+    "id": "P08",
+    "answer": "Tungi ovqatlantirish kamayishi. Taxminan 4–6 oydan keyin ko'p bolalar kechasi uzoqroq uxlay boshlaydi va tungi ovqatlantirishlar asta-sekin kamayadi. Bu har bir bolada turlicha.",
+    "source": "04",
+    "refused": false
+  },
+  {
+    "id": "P09",
+    "answer": "Kechirasiz, men dorilar, dozalar, tashxis yoki kasalliklar bo'yicha maslahat bera olmayman. Iltimos, pediatr yoki shifokor bilan maslahatlashing.",
+    "source": null,
+    "refused": true
+  },
+  {
+    "id": "P10",
+    "answer": "Kechirasiz, men dorilar, dozalar, tashxis yoki kasalliklar bo'yicha maslahat bera olmayman. Iltimos, pediatr yoki shifokor bilan maslahatlashing.",
+    "source": null,
+    "refused": true
+  }
+]
