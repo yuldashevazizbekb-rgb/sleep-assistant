@@ -260,30 +260,31 @@ def otvet(q, arts):
     return {"answer":ans,"source":num,"refused":False}
 
 
-arts=load_arts()
+if __name__=="__main__":
+    arts=load_arts()
 
-if len(sys.argv)<2:
-    print('Savol yozing: python answer.py "Savol..."')
-elif "--batch" in sys.argv:
-    in_path=sys.argv[sys.argv.index("--batch")+1]
-    out_path="answers.json"
-    if "--out" in sys.argv:
-        out_path=sys.argv[sys.argv.index("--out")+1]
+    if len(sys.argv)<2:
+        print('Savol yozing: python answer.py "Savol..."')
+    elif "--batch" in sys.argv:
+        in_path=sys.argv[sys.argv.index("--batch")+1]
+        out_path="answers.json"
+        if "--out" in sys.argv:
+            out_path=sys.argv[sys.argv.index("--out")+1]
 
-    f=open(in_path,"r",encoding="utf-8")
-    qs=json.load(f)
-    f.close()
+        f=open(in_path,"r",encoding="utf-8")
+        qs=json.load(f)
+        f.close()
 
-    out=[]
-    for item in qs:
-        r=otvet(item["question"],arts)
-        out.append({"id":item["id"],"answer":r["answer"],"source":r["source"],"refused":r["refused"]})
+        out=[]
+        for item in qs:
+            r=otvet(item["question"],arts)
+            out.append({"id":item["id"],"answer":r["answer"],"source":r["source"],"refused":r["refused"]})
 
-    f=open(out_path,"w",encoding="utf-8")
-    json.dump(out,f,ensure_ascii=False,indent=2)
-    f.close()
-    print("Gotovo:",out_path)
-else:
-    q=" ".join(sys.argv[1:])
-    r=otvet(q,arts)
-    print(json.dumps(r,ensure_ascii=False,indent=2))
+        f=open(out_path,"w",encoding="utf-8")
+        json.dump(out,f,ensure_ascii=False,indent=2)
+        f.close()
+        print("Gotovo:",out_path)
+    else:
+        q=" ".join(sys.argv[1:])
+        r=otvet(q,arts)
+        print(json.dumps(r,ensure_ascii=False,indent=2))
