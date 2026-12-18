@@ -22,9 +22,10 @@ med_slova = [
 "doza","milligram","retsept","dorixona","apteka",
 "harorat","isitma","temperatura","gradus","daraja","38.","39.","40.","38,","39,","40,",
 "kasal","tashxis","diagnoz","davola","shamolla","yo'tal","yotal","tumov","gripp",
-"allergiya","toshma","ich ket","qus","qayt qil","og'riq","ogriq","ogriyap",
+"allergiya","toshma","ich ket","qusish","qusyap","qusdi","qusadi","qayt qil","og'riq","ogriq","ogriyap",
 "infeksiya","virus","bronxit","pnevmoniya","raxit","anemiya","kolik","diareya",
-"qabziyat","gijja","emlash"
+"qabziyat","gijja","emlash",
+"autizm","epilepsiya","nevrolog","psixolog","gipertonus","displaziya","diabet","astma","sariqlik"
 ]
 
 musor = [
